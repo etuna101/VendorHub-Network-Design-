@@ -41,7 +41,7 @@ Vendors and administrators communicate with the application server. The applicat
 
 ## Network Topology
 
-![VendorHub Network Topology](screenshots/network-topology.png)
+![VendorHub Network Topology](Network Design/screenshots.png)
 
 ## Testing
 
@@ -49,7 +49,7 @@ The network was tested using ICMP ping to verify connectivity between devices an
 
 ## Project Files
 
-- `VendorHub_Network_Topology.pkt` – Cisco Packet Tracer simulation.
+- `VendorHub-Network-Design.pkt` – Cisco Packet Tracer simulation.
 - `screenshots/` – Network topology and connectivity test screenshots.
 
 ## Learning Outcomes
